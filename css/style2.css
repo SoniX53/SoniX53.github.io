@@ -110,3 +110,73 @@ font-color: white;
   color: orange;
   cursor: url('cursor.png'), auto;
 }
+.end {
+  background-color: #0652DD;
+  width: 500px;
+  cursor: url('cursor.png'), auto;
+}
+.end ul {
+  padding: 15px;
+  margin: 20px;
+  border: 5px solid white;
+  width: 175px;
+  border-radius: 12px;
+  transition: width 0.5s;
+  cursor: url('cursor.png'), auto;
+}
+.end ul:hover {
+  transition: width 0.5s;
+  width: 250px;
+  cursor: url('cursor.png'), auto;
+}
+.end h3 {
+  font-size: 36px;
+  padding: 20px;
+  margin: 15px;
+  color: white;
+  transition: color 0.3s;
+  width: 375px;
+  cursor: url('cursor.png'), auto;
+}
+.end h3:hover {
+  font-size: 36px;
+  padding: 20px;
+  margin: 15px;
+  color: orange;
+  transition: color 0.3s;
+  cursor: url('cursor.png'), auto;
+}
+.end p {
+  color: white;
+  text-align: center;
+  font-size: 12px;
+  transition: font-size 0.3s;
+  cursor: url('cursor.png'), auto;
+}
+.end p:hover {
+  font-size: 14px;
+  transition: font-size 0.3s;
+  cursor: url('cursor.png'), auto;
+}
+.end li {
+  text-decoration: none;
+  color: white;
+  cursor: url('cursor.png'), auto;
+}
+.end h2 {
+  text-align: right;
+  cursor: url('cursor.png'), auto;
+}
+.end a {
+  color: orange;
+  font-size: 16px;
+  transition: color 0.3s, font-size 0.3s;
+  text-decoration: none;
+  cursor: url('cursor.png'), auto;
+}
+.end a:hover {
+  color: white;
+  font-size: 18px;
+  transition: color 0.3s, font-size 0.3s;
+  cursor: url('cursor.png'), auto;
+}
